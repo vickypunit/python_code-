@@ -1,0 +1,15 @@
+# wap to demonstrate the use of set in pyton
+my_set={45,65,78,89,90,42,13,12,20}
+print("Original set is: ",str(my_set))
+my_set.add(88)
+my_set.add(40)
+print("After adding 2 items; set is: ",str(my_set))
+my_set.remove(12)
+print("After removing item 12; set is: ",str(my_set))
+my_set.discard(78)
+print("After removing item 78; set is: ",str(my_set))
+d_item=my_set.pop()
+print("Randomly deleted set is: ",d_item)
+print("After deletion set is: ",str(my_set))
+my_set.clear()
+print("After clearing item; set is:  ",str(my_set))
