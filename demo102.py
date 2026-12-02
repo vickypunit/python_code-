@@ -1,4 +1,4 @@
-""" WAP to generate graph of sin and cas"""
+""" WAP to generate graph of sin and cos"""
 import matplotlib.pyplot as plt
 import numpy as np
 range_num=np.linspace( 1,10,100)
